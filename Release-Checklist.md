@@ -3,4 +3,5 @@
 * Minify `/src/arrive.js` and add the minified content to a new file `/relases/arrive-x.x.x.min.js`, don't forget to add copyright notice to the minified file.
 * Update latest version and download link in `README.md`.
 * Merge `dev` into `master` branch.
+* Test the new release.
 * Create a new tag named `vx.x.x` and a new release named `arrive vx.x.x`.
