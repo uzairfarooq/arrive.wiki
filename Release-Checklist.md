@@ -4,7 +4,6 @@
 * Update version in `bower.json`
 * Update version in `package.json`
 * Merge `dev` into `master` branch.
-* Update version in `package.json`
 * Publish new version on npm using: `npm publish`
 * Test the new release.
 * Create a new tag named `vx.x.x` and a new release named `arrive vx.x.x`.
